@@ -33,7 +33,5 @@ public class Method {
 		MethodOverriding mor = new MethodOverriding();
 		int return1=mor.add(10, 20);
 		System.out.println(return1);
-		
 	}
-
 }

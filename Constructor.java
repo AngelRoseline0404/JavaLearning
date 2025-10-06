@@ -62,7 +62,7 @@ public class Constructor {
 		Windows win = new Windows();
 		Windows win1 = new Windows(10);
 		
-		new Windows().show(); //Anonymous Object
+		new Windows().show();	//Anonymous Object
 	}
 
 }
